@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactForm from '@/components/form/ContactForm';
+import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardSixteen from '@/components/sections/feature/FeatureCardSixteen';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
@@ -159,13 +159,20 @@ export default function LandingPage() {
   </div>
 
   <div id="quote" data-section="quote">
-      <ContactForm
-      tag="Contact Us"
+      <ContactSplitForm
       title="Request Your Free Estimate"
-      description="Request your quote today by providing your contact info, address, and a description of the services you need."
-      buttonText="Submit Request"
-      termsText="By submitting your request, you agree to our contact process."
+      description="Provide your details below to receive a custom quote for our premium services."
+      inputs={[
+        { name: "firstName", type: "text", placeholder: "First Name", required: true },
+        { name: "lastName", type: "text", placeholder: "Last Name", required: true },
+        { name: "email", type: "email", placeholder: "Email Address", required: true },
+        { name: "phone", type: "tel", placeholder: "Phone Number", required: true },
+        { name: "address", type: "text", placeholder: "Property Address", required: true }
+      ]}
+      textarea={{ name: "description", placeholder: "Please describe the service you need.", rows: 4, required: true }}
       useInvertedBackground={false}
+      buttonText="Submit Request"
+      imageSrc="http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg"
     />
   </div>
 
