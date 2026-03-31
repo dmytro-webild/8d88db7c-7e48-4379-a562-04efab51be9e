@@ -46,7 +46,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{
         variant: "gradient-bars"}}
-      title="Make your home look cleaner, brighter, and expensive."
+      title="Restore Your Home’s Curb Appeal, Instantly."
       description="Premium exterior cleaning that delivers polished results with the communication and reliability you deserve."
       testimonials={[
         { name: "Sarah Johnson", handle: "@sarahj", testimonial: "Very polite, on time, and committed to making everything perfect.", rating: 5 },
