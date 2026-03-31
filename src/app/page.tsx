@@ -80,7 +80,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       negativeCard={{
         items: [
-          "Roof Washing",          "Fence & Deck Cleaning",          "Full Property Packages"],
+          "Roof Washing",          "Fence & Deck Cleaning",          "Screen Repair",          "Full Property Packages"],
       }}
       positiveCard={{
         items: [
