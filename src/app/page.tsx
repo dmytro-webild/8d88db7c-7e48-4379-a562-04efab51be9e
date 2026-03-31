@@ -63,35 +63,35 @@ export default function LandingPage() {
           handle: "@sarahj",
           testimonial: "Very polite, on time, and committed to making everything perfect.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg?_wi=1",
         },
         {
           name: "Michael Chen",
           handle: "@mchen",
           testimonial: "Very fast and thorough window cleaning. Friendly, efficient, and excellent service.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-with-cleaning-equipment-living-room_329181-649.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-with-cleaning-equipment-living-room_329181-649.jpg?_wi=1",
         },
         {
           name: "Emily Rodriguez",
           handle: "@emilyrod",
           testimonial: "Quick and efficient. Beautiful results. Prompt and courteous.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-office-holding-tablet_23-2148356266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-office-holding-tablet_23-2148356266.jpg?_wi=1",
         },
         {
           name: "David Kim",
           handle: "@dkim",
           testimonial: "Excellent, professional, and a great value. Highly recommend.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-colleagues-discussing-break-time_23-2149308452.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-colleagues-discussing-break-time_23-2149308452.jpg?_wi=1",
         },
         {
           name: "Jessica Lee",
           handle: "@jessl",
           testimonial: "My home exterior looks brand new. The transformation is incredible.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg?_wi=2",
         },
       ]}
       buttons={[
@@ -104,7 +104,7 @@ export default function LandingPage() {
           href: "#services",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1"
       imageAlt="Professional powerwashing service on residential property"
       mediaAnimation="slide-up"
       avatars={[
@@ -222,7 +222,7 @@ export default function LandingPage() {
           quote: "Very polite, on time, and committed to making everything perfect.",
           name: "Sarah Johnson",
           role: "Homeowner",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg?_wi=3",
         },
         {
           id: "tr2",
@@ -230,7 +230,7 @@ export default function LandingPage() {
           quote: "Very fast and thorough window cleaning. Friendly and efficient.",
           name: "Michael Chen",
           role: "Homeowner",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-with-cleaning-equipment-living-room_329181-649.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-man-with-cleaning-equipment-living-room_329181-649.jpg?_wi=2",
         },
         {
           id: "tr3",
@@ -238,7 +238,7 @@ export default function LandingPage() {
           quote: "Quick and efficient. Beautiful results. Prompt and courteous.",
           name: "Emily Rodriguez",
           role: "Homeowner",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-office-holding-tablet_23-2148356266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-woman-office-holding-tablet_23-2148356266.jpg?_wi=2",
         },
         {
           id: "tr4",
@@ -246,7 +246,7 @@ export default function LandingPage() {
           quote: "Excellent, professional, and a great value. Highly recommend.",
           name: "David Kim",
           role: "Homeowner",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-colleagues-discussing-break-time_23-2149308452.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiley-colleagues-discussing-break-time_23-2149308452.jpg?_wi=2",
         },
         {
           id: "tr5",
@@ -254,7 +254,7 @@ export default function LandingPage() {
           quote: "The best exterior cleaning experience I have ever had. Professional.",
           name: "Jessica Lee",
           role: "Homeowner",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-laptop_273609-12858.jpg?_wi=4",
         },
       ]}
       title="What Homeowners Say"
@@ -276,7 +276,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=2"
       imageAlt="J and L Powerwashing logo"
       columns={[
         {
