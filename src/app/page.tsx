@@ -62,7 +62,7 @@ export default function LandingPage() {
       imageSrc="http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1"
       imageAlt="Professional powerwashing service on residential property"
       mediaAnimation="slide-up"
-      avatarText="Trusted by homeowners"
+      avatarText="Trusted by 500+ local homeowners"
       marqueeItems={[
         { type: "text", text: "Professional Service" },
         { type: "text", text: "Eco-Friendly Cleaning" },
