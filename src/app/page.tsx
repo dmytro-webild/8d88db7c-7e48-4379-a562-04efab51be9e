@@ -128,7 +128,7 @@ export default function LandingPage() {
         {
           id: "p1",          value: "01",          title: "Request a Quote",          description: "Tell us what you need cleaned and we'll guide you to the right service.",          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg"},
         {
-          id: "p2",          value: "02",          title: "Get Scheduled",          description: "We make booking simple and communicate clearly every step of the way.",          imageSrc: "http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg"},
+          id: "p2",          value: "02",          title: "Get Scheduled",          description: "We make booking simple and communicate clearly every step of the way.",          imageSrc: "http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=1"},
         {
           id: "p3",          value: "03",          title: "Enjoy Results",          description: "Get that polished, high-end clean that makes the whole home feel refreshed.",          imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg"},
       ]}
@@ -172,7 +172,7 @@ export default function LandingPage() {
       textarea={{ name: "description", placeholder: "Please describe the service you need.", rows: 4, required: true }}
       useInvertedBackground={false}
       buttonText="Submit Request"
-      imageSrc="http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=2"
     />
   </div>
 
