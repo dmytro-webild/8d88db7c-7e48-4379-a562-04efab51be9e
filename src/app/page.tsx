@@ -82,12 +82,11 @@ export default function LandingPage() {
       tag="Our Promise"
       tagIcon={CheckCircle}
       negativeCard={{
-        items: [
-          "Roof Washing",          "Fence & Deck Cleaning",          "Screen Repair",          "Full Property Packages"],
+        items: [],
       }}
       positiveCard={{
         items: [
-          "Window Cleaning",          "House Soft Washing",          "Concrete Cleaning"],
+          "Roof Washing",          "Fence & Deck Cleaning",          "Screen Repair",          "Full Property Packages", "Window Cleaning",          "House Soft Washing",          "Concrete Cleaning"],
       }}
       title="Premium Exterior Care Services"
       description="We offer a wide range of cleaning services designed to restore your home's curb appeal safely and efficiently."
