@@ -57,7 +57,7 @@ export default function LandingPage() {
       ]}
       buttons={[
         { text: "Get a Quote", href: "#quote" },
-        { text: "Our Services", href: "#services" },
+        { text: "View Our Process", href: "#process" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1"
       imageAlt="Professional powerwashing service on residential property"
