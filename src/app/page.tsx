@@ -161,7 +161,7 @@ export default function LandingPage() {
   <div id="quote" data-section="quote">
       <ContactForm
       tag="Contact Us"
-      title="Ready for a Property Reset?"
+      title="Request Your Free Estimate"
       description="Request your quote today by providing your contact info, address, and a description of the services you need."
       buttonText="Submit Request"
       termsText="By submitting your request, you agree to our contact process."
