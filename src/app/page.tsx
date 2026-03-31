@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import { CheckCircle } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardSixteen from '@/components/sections/feature/FeatureCardSixteen';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
@@ -78,6 +79,8 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="split"
       useInvertedBackground={false}
+      tag="Our Promise"
+      tagIcon={CheckCircle}
       negativeCard={{
         items: [
           "Roof Washing",          "Fence & Deck Cleaning",          "Screen Repair",          "Full Property Packages"],
