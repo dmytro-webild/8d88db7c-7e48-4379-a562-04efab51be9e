@@ -165,6 +165,7 @@ export default function LandingPage() {
       description="Request your quote today by providing your contact info, address, and a description of the services you need."
       buttonText="Submit Request"
       termsText="By submitting your request, you agree to our contact process."
+      useInvertedBackground={false}
     />
   </div>
 
