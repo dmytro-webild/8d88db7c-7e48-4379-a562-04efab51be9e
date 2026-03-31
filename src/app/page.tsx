@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactCenter from '@/components/sections/contact/ContactCenter';
+import ContactForm from '@/components/form/ContactForm';
 import FeatureCardSixteen from '@/components/sections/feature/FeatureCardSixteen';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
@@ -159,13 +159,12 @@ export default function LandingPage() {
   </div>
 
   <div id="quote" data-section="quote">
-      <ContactCenter
-      useInvertedBackground={false}
-      background={{
-        variant: "plain"}}
+      <ContactForm
       tag="Contact Us"
       title="Ready for a Property Reset?"
-      description="Request your quote today and let us give your home the luxury clean it deserves."
+      description="Request your quote today by providing your contact info, address, and a description of the services you need."
+      buttonText="Submit Request"
+      termsText="By submitting your request, you agree to our contact process."
     />
   </div>
 
