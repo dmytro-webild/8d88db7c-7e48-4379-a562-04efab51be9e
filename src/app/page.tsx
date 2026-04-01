@@ -75,7 +75,6 @@ export default function LandingPage() {
       useInvertedBackground={false}
       tag="Our Promise"
       tagIcon={CheckCircle}
-      animationType="slide-up"
       features={[
           { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1" },
           { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg" },
