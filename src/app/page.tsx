@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import { CheckCircle } from "lucide-react";
+import { CheckCircle, Zap, Droplets, Grid3X3 } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
@@ -30,6 +30,7 @@ export default function LandingPage() {
       <NavbarLayoutFloatingOverlay
       navItems={[
         { name: "Services", id: "services" },
+        { name: "Specialized Services", id: "specialized-services" },
         { name: "Process", id: "process" },
         { name: "Reviews", id: "reviews" },
         { name: "Contact", id: "quote" },
@@ -76,7 +77,7 @@ export default function LandingPage() {
       <FeatureCardSix
       textboxLayout="inline-image"
       useInvertedBackground={false}
-      tag="Our Promise"
+      tag="Our Core Services"
       tagIcon={CheckCircle}
       features={[
           { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775003583973-2kz0aw29.jpg" },
@@ -85,6 +86,22 @@ export default function LandingPage() {
       ]}
       title="Premium Exterior Care Services"
       description="We offer a comprehensive range of exterior cleaning services to restore your home's curb appeal with professional, high-quality care."
+    />
+  </div>
+
+  <div id="specialized-services" data-section="specialized-services">
+      <FeatureCardSix
+      textboxLayout="inline-image"
+      useInvertedBackground={true}
+      tag="Specialized Care"
+      tagIcon={Zap}
+      features={[
+          { id: 1, title: "Roof Wash", description: "Extend the life of your roof with our safe, effective low-pressure cleaning treatment.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775003583973-2kz0aw29.jpg" },
+          { id: 2, title: "Gutter Brightening", description: "Remove stubborn oxidation and tiger stripes from your gutters for a like-new look.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg" },
+          { id: 3, title: "Screen Repair", description: "Restore damaged screens and improve visibility with our expert repair service.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-vq3ug4x7.jpg" }
+      ]}
+      title="Specialized Maintenance Solutions"
+      description="Beyond standard cleaning, we offer dedicated services to address specific home maintenance needs."
     />
   </div>
 
@@ -151,6 +168,7 @@ export default function LandingPage() {
         {
           title: "Navigation", items: [
             { label: "Services", href: "#services" },
+            { label: "Specialized Services", href: "#specialized-services" },
             { label: "Reviews", href: "#reviews" },
             { label: "Quote", href: "#quote" },
           ],
