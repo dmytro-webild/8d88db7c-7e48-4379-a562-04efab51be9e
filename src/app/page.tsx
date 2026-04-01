@@ -66,6 +66,9 @@ export default function LandingPage() {
         { type: "text", text: "Satisfaction Guaranteed" },
         { type: "text", text: "Luxury Results" },
       ]}
+      className="h-auto"
+      mediaWrapperClassName="flex flex-col gap-4"
+      containerClassName="[&_div[data-webild-id='webild-1775003865218-0vgsd1mr7']]:h-4 [&_div[data-webild-id='webild-1775003865218-0vgsd1mr7']]:max-h-8"
     />
   </div>
 
