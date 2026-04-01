@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import { CheckCircle, Zap, Droplets, Grid3X3 } from "lucide-react";
+import { CheckCircle, Zap } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
@@ -40,14 +40,13 @@ export default function LandingPage() {
   </div>
 
   <div id="logo" data-section="logo" className="flex flex-col items-center pt-32 pb-16">
-    <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-primary-cta mb-4">
+    <div className="w-40 h-40 rounded-full overflow-hidden border-2 border-primary-cta mb-4">
       <img 
         src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" 
         alt="Company Logo" 
         className="w-full h-full object-cover"
       />
     </div>
-    <div className="text-center font-bold text-xl text-foreground">J and L Powerwashing</div>
   </div>
 
   <div id="hero" data-section="hero">
