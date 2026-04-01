@@ -80,9 +80,9 @@ export default function LandingPage() {
       tag="Our Core Services"
       tagIcon={CheckCircle}
       features={[
-          { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775003583973-2kz0aw29.jpg" },
-          { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg" },
-          { id: 3, title: "Concrete, Deck, and Fence Cleaning", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-vq3ug4x7.jpg" }
+          { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775003583973-2kz0aw29.jpg?_wi=1" },
+          { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg?_wi=1" },
+          { id: 3, title: "Concrete, Deck, and Fence Cleaning", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-vq3ug4x7.jpg?_wi=1" }
       ]}
       title="Premium Exterior Care Services"
       description="We offer a comprehensive range of exterior cleaning services to restore your home's curb appeal with professional, high-quality care."
@@ -96,9 +96,9 @@ export default function LandingPage() {
       tag="Specialized Care"
       tagIcon={Zap}
       features={[
-          { id: 1, title: "Roof Wash", description: "Extend the life of your roof with our safe, effective low-pressure cleaning treatment.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775003583973-2kz0aw29.jpg" },
-          { id: 2, title: "Gutter Brightening", description: "Remove stubborn oxidation and tiger stripes from your gutters for a like-new look.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg" },
-          { id: 3, title: "Screen Repair", description: "Restore damaged screens and improve visibility with our expert repair service.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-vq3ug4x7.jpg" }
+          { id: 1, title: "Roof Wash", description: "Extend the life of your roof with our safe, effective low-pressure cleaning treatment.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775003583973-2kz0aw29.jpg?_wi=2" },
+          { id: 2, title: "Gutter Brightening", description: "Remove stubborn oxidation and tiger stripes from your gutters for a like-new look.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg?_wi=2" },
+          { id: 3, title: "Screen Repair", description: "Restore damaged screens and improve visibility with our expert repair service.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-vq3ug4x7.jpg?_wi=2" }
       ]}
       title="Specialized Maintenance Solutions"
       description="Beyond standard cleaning, we offer dedicated services to address specific home maintenance needs."
