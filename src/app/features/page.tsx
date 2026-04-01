@@ -37,7 +37,7 @@ export default function FeaturesPage() {
             useInvertedBackground={false}
             features={[
               { id: 1, title: "Suburban Haven", description: "Complete exterior house wash and driveway cleaning.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg" },
-              { id: 2, title: "Brick Frontage", description: "Deep cleaning of brick walkway and siding restoration.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" },
+              { id: 2, title: "Brick Frontage", description: "Deep cleaning of brick walkway and siding restoration.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg?_wi=2" },
               { id: 3, title: "Modern Patio", description: "Refreshing hardscape areas with precision powerwashing.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-vq3ug4x7.jpg" }
             ]}
           />
