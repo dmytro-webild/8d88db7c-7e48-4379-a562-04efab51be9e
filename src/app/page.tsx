@@ -55,7 +55,7 @@ export default function LandingPage() {
         { text: "Get a Quote", href: "#quote" },
         { text: "View Our Process", href: "#process" },
       ]}
-      imageSrc="/images/logo-placeholder.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1774998889959-3ov1fzkp.png"
       imageAlt="Company Logo"
       mediaAnimation="slide-up"
       avatarText="Trusted by 500+ local homeowners"
