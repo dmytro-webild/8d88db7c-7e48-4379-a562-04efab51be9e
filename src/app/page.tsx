@@ -57,6 +57,7 @@ export default function LandingPage() {
       ]}
       imageSrc="/images/logo-placeholder.png"
       imageAlt="Company Logo"
+      imageClassName="max-w-[200px] mx-auto"
       mediaAnimation="slide-up"
       avatarText="Trusted by 500+ local homeowners"
       marqueeItems={[
