@@ -42,7 +42,7 @@ export default function LandingPage() {
   <div id="logo" data-section="logo" className="flex flex-col items-center pt-32 pb-16">
     <div className="w-40 h-40 rounded-full overflow-hidden border-2 border-primary-cta mb-4 flex items-center justify-center">
       <img 
-        src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" 
+        src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004523061-95ingf4a.jpg" 
         alt="Company Logo" 
         className="w-full h-full object-cover"
       />
