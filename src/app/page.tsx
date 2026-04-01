@@ -69,7 +69,7 @@ export default function LandingPage() {
         { text: "View Our Process", href: "#process" },
         { text: "Call Now", onClick: () => window.location.href = 'tel:+15550000000' },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg?_wi=1"
       imageAlt="Professional powerwashing service on residential property"
       mediaAnimation="slide-up"
       avatarText="Trusted by 500+ local homeowners"
