@@ -77,8 +77,8 @@ export default function LandingPage() {
       tagIcon={CheckCircle}
       features={[
           { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1" },
-          { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg" },
-          { id: 3, title: "Concrete & Deck Care", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg" }
+          { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg?_wi=1" },
+          { id: 3, title: "Concrete & Deck Care", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg?_wi=1" }
       ]}
       title="Premium Exterior Care Services"
       description="We offer a comprehensive range of exterior cleaning services to restore your home's curb appeal with professional, high-quality care."
@@ -92,13 +92,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "p1", value: "01", title: "Request a Quote", description: "Tell us what you need cleaned and we'll guide you to the right service.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg"
+          id: "p1", value: "01", title: "Request a Quote", description: "Tell us what you need cleaned and we'll guide you to the right service.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg?_wi=2"
         },
         {
           id: "p2", value: "02", title: "Get Scheduled", description: "We make booking simple and communicate clearly every step of the way.", imageSrc: "http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=1"
         },
         {
-          id: "p3", value: "03", title: "Enjoy Results", description: "Get that polished, high-end clean that makes the whole home feel refreshed.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg"
+          id: "p3", value: "03", title: "Enjoy Results", description: "Get that polished, high-end clean that makes the whole home feel refreshed.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg?_wi=2"
         },
       ]}
       title="The Premium Experience"
