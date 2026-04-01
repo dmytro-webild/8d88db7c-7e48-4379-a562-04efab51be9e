@@ -29,9 +29,14 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingOverlay
       navItems={[
-        { name: "Process", id: "process" },
-        { name: "Reviews", id: "reviews" },
-        { name: "Contact", id: "quote" },
+        {
+          name: "Services",          id: "services"},
+        {
+          name: "Process",          id: "process"},
+        {
+          name: "Reviews",          id: "reviews"},
+        {
+          name: "Contact",          id: "quote"},
       ]}
       brandName="J and L Powerwashing"
     />
@@ -66,6 +71,25 @@ export default function LandingPage() {
         { type: "text", text: "Satisfaction Guaranteed" },
         { type: "text", text: "Luxury Results" },
       ]}
+    />
+  </div>
+
+  <div id="services" data-section="services">
+      <FeatureCardSixteen
+      animationType="slide-up"
+      textboxLayout="split"
+      useInvertedBackground={false}
+      tag="Our Promise"
+      tagIcon={CheckCircle}
+      negativeCard={{
+        items: [],
+      }}
+      positiveCard={{
+        items: [
+          "Roof Washing", "Fence & Deck Cleaning", "Screen Repair", "Full Property Packages", "Window Cleaning", "House Soft Washing", "Concrete Cleaning"],
+      }}
+      title="Premium Exterior Care Services"
+      description="We offer a wide range of cleaning services designed to restore your home's curb appeal safely and efficiently."
     />
   </div>
 
@@ -128,6 +152,7 @@ export default function LandingPage() {
       columns={[
         {
           title: "Navigation",          items: [
+            { label: "Services", href: "#services" },
             { label: "Reviews", href: "#reviews" },
             { label: "Quote", href: "#quote" },
           ],
