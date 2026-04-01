@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import { CheckCircle } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
-import FeatureCardSixteen from '@/components/sections/feature/FeatureCardSixteen';
+import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
 import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
@@ -70,18 +70,17 @@ export default function LandingPage() {
   </div>
 
   <div id="services" data-section="services">
-      <FeatureCardSixteen
-      animationType="slide-up"
-      textboxLayout="split"
+      <FeatureCardSix
+      textboxLayout="inline-image"
       useInvertedBackground={false}
       tag="Our Promise"
       tagIcon={CheckCircle}
-      negativeCard={{
-        items: [],
-      }}
-      positiveCard={{
-        items: ["Window Cleaning", "House Soft Washing", "Concrete Cleaning", "Roof Washing", "Fence & Deck Cleaning", "Screen Repair", "Full Property Packages"],
-      }}
+      animationType="slide-up"
+      features={[
+          { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1" },
+          { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg" },
+          { id: 3, title: "Concrete & Deck Care", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg" }
+      ]}
       title="Premium Exterior Care Services"
       description="We offer a comprehensive range of exterior cleaning services to restore your home's curb appeal with professional, high-quality care."
     />
