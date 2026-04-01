@@ -39,17 +39,6 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="logo" data-section="logo" className="flex flex-col items-center pt-32 pb-16">
-    <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-primary-cta mb-4">
-      <img 
-        src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" 
-        alt="Company Logo" 
-        className="w-full h-full object-cover"
-      />
-    </div>
-    <div className="text-center font-bold text-xl text-foreground">J and L Powerwashing</div>
-  </div>
-
   <div id="hero" data-section="hero">
       <HeroSplitTestimonial
       useInvertedBackground={false}
@@ -169,6 +158,17 @@ export default function LandingPage() {
       buttonText="Submit Request"
       imageSrc="http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=2"
     />
+  </div>
+
+  <div id="logo" data-section="logo" className="flex flex-col items-center pt-32 pb-16 mt-[100vh]">
+    <div className="w-48 h-48 rounded-full overflow-hidden border-4 border-primary-cta mb-4">
+      <img 
+        src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" 
+        alt="Company Logo" 
+        className="w-full h-full object-cover"
+      />
+    </div>
+    <div className="text-center font-bold text-3xl text-foreground">J and L Powerwashing</div>
   </div>
 
   <div id="footer" data-section="footer">
