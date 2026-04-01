@@ -26,8 +26,8 @@ export default function LandingPage() {
         headingFontWeight="normal"
     >
       <ReactLenis root>
-  <div id="logo" data-section="logo" className="flex justify-center pt-8">
-    <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-primary-cta">
+  <div id="logo" data-section="logo" className="flex justify-start pt-16 pl-8 md:pl-20">
+    <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-primary-cta">
       <img 
         src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" 
         alt="Company Logo" 
