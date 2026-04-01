@@ -122,13 +122,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "p1", value: "01", title: "Request a Quote", description: "Tell us what you need cleaned and we'll guide you to the right service.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722721-h96dc2i7.jpg"
+          id: "p1", value: "01", title: "Request a Quote", description: "Tell us what you need.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722721-h96dc2i7.jpg"
         },
         {
-          id: "p2", value: "02", title: "Get Scheduled", description: "We make booking simple and communicate clearly every step of the way.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004523061-bhomdimj.jpg"
+          id: "p2", value: "02", title: "Get Scheduled", description: "We make booking simple.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004523061-bhomdimj.jpg"
         },
         {
-          id: "p3", value: "03", title: "Enjoy Results", description: "Get that polished, high-end clean that makes the whole home feel refreshed.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-zoel0dot.jpg"
+          id: "p3", value: "03", title: "Enjoy Results", description: "Get that polished, high-end clean.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-zoel0dot.jpg"
         },
       ]}
       title="The Premium Experience"
