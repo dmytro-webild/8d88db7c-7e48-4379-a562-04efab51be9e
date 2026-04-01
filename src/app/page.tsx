@@ -79,7 +79,7 @@ export default function LandingPage() {
       tag="Our Promise"
       tagIcon={CheckCircle}
       features={[
-          { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1" },
+          { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775003583973-2kz0aw29.jpg" },
           { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg?_wi=1" },
           { id: 3, title: "Concrete, Deck, and Fence Cleaning", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg?_wi=1" }
       ]}
