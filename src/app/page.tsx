@@ -101,7 +101,7 @@ export default function LandingPage() {
           id: "p2", value: "02", title: "Get Scheduled", description: "We make booking simple and communicate clearly every step of the way.", imageSrc: "http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=1"
         },
         {
-          id: "p3", value: "03", title: "Enjoy Results", description: "Get that polished, high-end clean that makes the whole home feel refreshed.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg?_wi=2"
+          id: "p3", value: "03", title: "Enjoy Results", description: "Get that polished, high-end clean that makes the whole home feel refreshed.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-zoel0dot.jpg"
         },
       ]}
       title="The Premium Experience"
