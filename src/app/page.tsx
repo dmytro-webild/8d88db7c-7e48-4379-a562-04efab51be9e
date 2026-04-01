@@ -57,11 +57,12 @@ export default function LandingPage() {
       title="Restore Your Home’s Curb Appeal, Instantly."
       description="Premium exterior cleaning that delivers polished results with the communication and reliability you deserve."
       testimonials={[
-        { name: "Sarah Johnson", handle: "@sarahj", testimonial: "Very polite, on time, and committed to making everything perfect.", rating: 5 },
-        { name: "Michael Chen", handle: "@mchen", testimonial: "Very fast and thorough window cleaning. Friendly, efficient, and excellent service.", rating: 5 },
-        { name: "Emily Rodriguez", handle: "@emilyrod", testimonial: "Quick and efficient. Beautiful results. Prompt and courteous.", rating: 5 },
-        { name: "David Kim", handle: "@dkim", testimonial: "Excellent, professional, and a great value. Highly recommend.", rating: 5 },
-        { name: "Jessica Lee", handle: "@jessl", testimonial: "My home exterior looks brand new. The transformation is incredible.", rating: 5 },
+        { name: "Greg Daggett", handle: "@homeowner", testimonial: "Great job would recommend you to anyone.", rating: 5 },
+        { name: "Marck Schelling", handle: "@homeowner", testimonial: "Jackson did a great job!!!! My house has never looked better. Jackson was very polite and professional. He communicates very well with his clients. I highly recommend J and L Powerwashing!😊", rating: 5 },
+        { name: "Brenda Weaver", handle: "@homeowner", testimonial: "J and L Powerwashing did a Great job on washing down my entire 2 Story house and the windows. I have older Vinyl siding and it really brighten the look and got rid of the awful algea on the backside of the house. Jackson was quick to get me scheduled prompt on time, courteous and great to work with. I would highly recommend.", rating: 5 },
+        { name: "Garret Gardner", handle: "@homeowner", testimonial: "Excellent, professional, and great value service. I recommend highly.", rating: 5 },
+        { name: "Mark Doane", handle: "@homeowner", testimonial: "Great work. Will use again.", rating: 5 },
+        { name: "Tracy Fitzpatrick", handle: "@homeowner", testimonial: "Quick and efficient! Will be a repeat customer.", rating: 5 },
       ]}
       buttons={[
         { text: "Get a Quote", href: "#quote" },
@@ -143,11 +144,12 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "tr1", title: "Excellent Service", quote: "Very polite, on time, and committed to making everything perfect.", name: "Sarah Johnson", role: "Homeowner" },
-        { id: "tr2", title: "Fast and Reliable", quote: "Very fast and thorough window cleaning. Friendly and efficient.", name: "Michael Chen", role: "Homeowner" },
-        { id: "tr3", title: "Professional Results", quote: "Quick and efficient. Beautiful results. Prompt and courteous.", name: "Emily Rodriguez", role: "Homeowner" },
-        { id: "tr4", title: "Great Value", quote: "Excellent, professional, and a great value. Highly recommend.", name: "David Kim", role: "Homeowner" },
-        { id: "tr5", title: "Game Changer", quote: "The best exterior cleaning experience I have ever had. Professional.", name: "Jessica Lee", role: "Homeowner" },
+        { id: "tr1", title: "Great Work", quote: "Great job would recommend you to anyone.", name: "Greg Daggett", role: "Homeowner" },
+        { id: "tr2", title: "Excellent", quote: "Jackson did a great job!!!! My house has never looked better. Jackson was very polite and professional. He communicates very well with his clients. I highly recommend J and L Powerwashing!😊", name: "Marck Schelling", role: "Homeowner" },
+        { id: "tr3", title: "Highly Recommend", quote: "J and L Powerwashing did a Great job on washing down my entire 2 Story house and the windows. I have older Vinyl siding and it really brighten the look and got rid of the awful algea on the backside of the house. Jackson was quick to get me scheduled prompt on time, courteous and great to work with. I would highly recommend.", name: "Brenda Weaver", role: "Homeowner" },
+        { id: "tr4", title: "Professional", quote: "Excellent, professional, and great value service. I recommend highly.", name: "Garret Gardner", role: "Homeowner" },
+        { id: "tr5", title: "Great Work", quote: "Great work. Will use again.", name: "Mark Doane", role: "Homeowner" },
+        { id: "tr6", title: "Efficient", quote: "Quick and efficient! Will be a repeat customer.", name: "Tracy Fitzpatrick", role: "Homeowner" },
       ]}
       title="What Homeowners Say"
       description="See why our clients recommend us to their neighbors and friends."
