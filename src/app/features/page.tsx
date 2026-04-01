@@ -23,12 +23,8 @@ export default function FeaturesPage() {
       <ReactLenis root>
         <NavbarLayoutFloatingOverlay
           navItems={[
-            { name: "Services", id: "/#services" },
-            { name: "Specialized Services", id: "/#specialized-services" },
-            { name: "Process", id: "/#process" },
-            { name: "Reviews", id: "/#reviews" },
+            { name: "Home", id: "/" },
             { name: "Features", id: "/features" },
-            { name: "Contact", id: "/#quote" },
           ]}
           brandName="J and L Powerwashing"
         />
@@ -38,6 +34,7 @@ export default function FeaturesPage() {
             title="Our Work Gallery"
             description="A look at some of the beautiful homes we've had the pleasure of servicing across our service areas."
             textboxLayout="default"
+            useInvertedBackground={false}
             features={[
               { id: 1, title: "Suburban Haven", description: "Complete exterior house wash and driveway cleaning.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg" },
               { id: 2, title: "Brick Frontage", description: "Deep cleaning of brick walkway and siding restoration.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" },
@@ -52,11 +49,8 @@ export default function FeaturesPage() {
           columns={[
             {
               title: "Navigation", items: [
-                { label: "Services", href: "/#services" },
-                { label: "Specialized Services", href: "/#specialized-services" },
-                { label: "Reviews", href: "/#reviews" },
+                { label: "Home", href: "/" },
                 { label: "Features", href: "/features" },
-                { label: "Quote", href: "/#quote" },
               ],
             },
             {
