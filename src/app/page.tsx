@@ -33,6 +33,7 @@ export default function LandingPage() {
         { name: "Specialized Services", id: "specialized-services" },
         { name: "Process", id: "process" },
         { name: "Reviews", id: "reviews" },
+        { name: "Features", id: "/features" },
         { name: "Contact", id: "quote" },
       ]}
       brandName="J and L Powerwashing"
@@ -180,6 +181,7 @@ export default function LandingPage() {
             { label: "Services", href: "#services" },
             { label: "Specialized Services", href: "#specialized-services" },
             { label: "Reviews", href: "#reviews" },
+            { label: "Features", href: "/features" },
             { label: "Quote", href: "#quote" },
           ],
         },
