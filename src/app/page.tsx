@@ -29,14 +29,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingOverlay
       navItems={[
-        {
-          name: "Services",          id: "services"},
-        {
-          name: "Process",          id: "process"},
-        {
-          name: "Reviews",          id: "reviews"},
-        {
-          name: "Contact",          id: "quote"},
+        { name: "Services", id: "services" },
+        { name: "Process", id: "process" },
+        { name: "Reviews", id: "reviews" },
+        { name: "Contact", id: "quote" },
       ]}
       brandName="J and L Powerwashing"
     />
@@ -45,8 +41,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroSplitTestimonial
       useInvertedBackground={false}
-      background={{
-        variant: "gradient-bars"}}
+      background={{ variant: "gradient-bars" }}
       title="Restore Your Home’s Curb Appeal, Instantly."
       description="Premium exterior cleaning that delivers polished results with the communication and reliability you deserve."
       testimonials={[
@@ -82,13 +77,13 @@ export default function LandingPage() {
       tag="Our Promise"
       tagIcon={CheckCircle}
       negativeCard={{
-        items: ["Window Cleaning", "House Soft Washing", "Concrete Cleaning"],
+        items: [],
       }}
       positiveCard={{
-        items: ["Roof Washing", "Fence & Deck Cleaning", "Screen Repair", "Full Property Packages"],
+        items: ["Window Cleaning", "House Soft Washing", "Concrete Cleaning", "Roof Washing", "Fence & Deck Cleaning", "Screen Repair", "Full Property Packages"],
       }}
       title="Premium Exterior Care Services"
-      description="We offer a wide range of cleaning services designed to restore your home's curb appeal safely and efficiently."
+      description="We offer a comprehensive range of exterior cleaning services to restore your home's curb appeal with professional, high-quality care."
     />
   </div>
 
@@ -99,11 +94,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "p1",          value: "01",          title: "Request a Quote",          description: "Tell us what you need cleaned and we'll guide you to the right service.",          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg"},
+          id: "p1", value: "01", title: "Request a Quote", description: "Tell us what you need cleaned and we'll guide you to the right service.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg"
+        },
         {
-          id: "p2",          value: "02",          title: "Get Scheduled",          description: "We make booking simple and communicate clearly every step of the way.",          imageSrc: "http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=1"},
+          id: "p2", value: "02", title: "Get Scheduled", description: "We make booking simple and communicate clearly every step of the way.", imageSrc: "http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=1"
+        },
         {
-          id: "p3",          value: "03",          title: "Enjoy Results",          description: "Get that polished, high-end clean that makes the whole home feel refreshed.",          imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg"},
+          id: "p3", value: "03", title: "Enjoy Results", description: "Get that polished, high-end clean that makes the whole home feel refreshed.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg"
+        },
       ]}
       title="The Premium Experience"
       description="Our streamlined process ensures you get the results you want with zero stress."
@@ -150,14 +148,14 @@ export default function LandingPage() {
       imageAlt="J and L Powerwashing logo"
       columns={[
         {
-          title: "Navigation",          items: [
+          title: "Navigation", items: [
             { label: "Services", href: "#services" },
             { label: "Reviews", href: "#reviews" },
             { label: "Quote", href: "#quote" },
           ],
         },
         {
-          title: "Legal",          items: [
+          title: "Legal", items: [
             { label: "Privacy Policy", href: "#" },
             { label: "Terms of Service", href: "#" },
           ],
