@@ -55,7 +55,7 @@ export default function LandingPage() {
         { text: "Get a Quote", href: "#quote" },
         { text: "View Our Process", href: "#process" },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004523061-bhomdimj.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg"
       imageAlt="Professional powerwashing service on residential property"
       mediaAnimation="slide-up"
       avatarText="Trusted by 500+ local homeowners"
