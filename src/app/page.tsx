@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import { CheckCircle, Zap } from "lucide-react";
+import { CheckCircle, Zap, Phone } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
 import FooterMedia from '@/components/sections/footer/FooterMedia';
@@ -66,6 +66,7 @@ export default function LandingPage() {
       buttons={[
         { text: "Get a Quote", href: "#quote" },
         { text: "View Our Process", href: "#process" },
+        { text: "Call Now", onClick: () => window.location.href = 'tel:+15550000000' },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg"
       imageAlt="Professional powerwashing service on residential property"
