@@ -108,7 +108,7 @@ export default function LandingPage() {
       features={[
           { id: 1, title: "Roof Wash", description: "Extend the life of your roof with our safe, effective low-pressure cleaning treatment.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775006583192-py2dghtg.jpg" },
           { id: 2, title: "Gutter Brightening", description: "Remove stubborn oxidation and tiger stripes from your gutters for a like-new look.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-6c2d4dt7.jpg?_wi=2" },
-          { id: 3, title: "Screen Repair", description: "Restore damaged screens and improve visibility with our expert repair service.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775005086750-vq3ug4x7.jpg?_wi=2" }
+          { id: 3, title: "Screen Repair", description: "Restore damaged screens and improve visibility with our expert repair service.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775006669592-ucvigtuv.jpg" }
       ]}
       title="Specialized Maintenance Solutions"
       description="Beyond standard cleaning, we offer dedicated services to address specific home maintenance needs."
