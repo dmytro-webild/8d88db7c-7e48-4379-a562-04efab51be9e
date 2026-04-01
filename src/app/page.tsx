@@ -74,7 +74,7 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="services" data-section="services">
+  <div id="services" data-section="services" className="flex justify-center w-full">
       <FeatureCardSixteen
       animationType="slide-up"
       textboxLayout="split"
@@ -86,7 +86,7 @@ export default function LandingPage() {
       }}
       positiveCard={{
         items: [
-          "Roof Washing", "Fence & Deck Cleaning", "Screen Repair", "Full Property Packages", "Window Cleaning", "House Soft Washing", "Concrete Cleaning"],
+          "Roof Washing, Fence & Deck Cleaning, Screen Repair, Full Property Packages, Window Cleaning, House Soft Washing, and Concrete Cleaning"],
       }}
       title="Premium Exterior Care Services"
       description="We offer a wide range of cleaning services designed to restore your home's curb appeal safely and efficiently."
