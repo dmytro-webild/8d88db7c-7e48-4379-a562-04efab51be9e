@@ -166,7 +166,7 @@ export default function LandingPage() {
       textarea={{ name: "description", placeholder: "Please describe the service you need.", rows: 4, required: true }}
       useInvertedBackground={false}
       buttonText="Submit Request"
-      imageSrc="http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=2"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775007169633-8qvo7tuq.jpg"
     />
   </div>
 
