@@ -122,7 +122,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "p1", value: "01", title: "Request a Quote", description: "Tell us what you need cleaned and we'll guide you to the right service.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg?_wi=2"
+          id: "p1", value: "01", title: "Request a Quote", description: "Tell us what you need cleaned and we'll guide you to the right service.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722721-h96dc2i7.jpg"
         },
         {
           id: "p2", value: "02", title: "Get Scheduled", description: "We make booking simple and communicate clearly every step of the way.", imageSrc: "http://img.b2bpic.net/free-photo/handsomen-man-black-sweater-washing-his-car_1157-35955.jpg?_wi=1"
