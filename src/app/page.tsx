@@ -78,10 +78,7 @@ export default function LandingPage() {
       features={[
           { id: 1, title: "Window Cleaning", description: "Crystal clear views with our streak-free professional window cleaning.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1" },
           { id: 2, title: "House Soft Washing", description: "Gentle yet effective cleaning for a pristine home exterior.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg?_wi=1" },
-          { id: 3, title: "Concrete, Deck, and Fence Cleaning", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg?_wi=1" },
-          { id: 4, title: "Roof Washing", description: "Safe, effective roof cleaning to extend the life of your roof.", imageSrc: "http://img.b2bpic.net/free-photo/happy-young-beautiful-woman-using-her-smart-phone-walking-city-street_1328-3521.jpg?_wi=1" },
-          { id: 5, title: "Gutter Brightening", description: "Restore the shine to your gutters with our professional brightening process.", imageSrc: "http://img.b2bpic.net/free-photo/low-angle-woman-working-as-plumber_23-2150746410.jpg?_wi=1" },
-          { id: 6, title: "Screen Repair", description: "Expert screen repair services to get your windows and doors back in top shape.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg?_wi=1" }
+          { id: 3, title: "Concrete, Deck, and Fence Cleaning", description: "Deep cleaning for driveways, decks, and outdoor surfaces.", imageSrc: "http://img.b2bpic.net/free-photo/casual-male-riding-bicycle-outdoors_23-2148687401.jpg?_wi=1" }
       ]}
       title="Premium Exterior Care Services"
       description="We offer a comprehensive range of exterior cleaning services to restore your home's curb appeal with professional, high-quality care."
