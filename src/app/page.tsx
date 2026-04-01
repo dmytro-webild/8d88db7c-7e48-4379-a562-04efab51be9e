@@ -26,14 +26,15 @@ export default function LandingPage() {
         headingFontWeight="normal"
     >
       <ReactLenis root>
-  <div id="logo" data-section="logo" className="flex justify-start pt-16 pl-8 md:pl-20">
-    <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-primary-cta">
+  <div id="logo" data-section="logo" className="flex flex-col items-center pt-8">
+    <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-primary-cta mb-4">
       <img 
         src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BjMR8G1lIuNsKCqf3T1LiY5Pqg/uploaded-1775004722722-lkxp1amq.jpg" 
         alt="Company Logo" 
         className="w-full h-full object-cover"
       />
     </div>
+    <div className="text-center font-bold text-xl text-foreground">J and L Powerwashing</div>
   </div>
 
   <div id="nav" data-section="nav">
